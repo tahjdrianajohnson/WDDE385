@@ -30,7 +30,7 @@ jobs:
 
       #Change the app-name to match what was provided to you in the publish settings file, this is in a naming convention of 'COURSENAME-STUDENTUID'
 
-        app-name: 'WDDE385-UMGC-tjohnson566'
+        app-name: 'wdde385-tjohnson566'
 
         slot-name: 'production'
 
