@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+
+  font-family: 'Arial', sans-serif;
+  background-color: lightgray;
+  color: black;
+}
+
+.container {
+  display: grid;
+  grid-template-areas:
+  "header header"
+  "sidebar main"
+  "footer footer";
+  grid-template-columns: 200px 1fr;
+  gap: 1rem;
+  padding: 1rem;
+}
+header, aside, main, footer {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px darkgray;
+}
+header {
+  grid-area: header;
+  text-align: center;
+  background-color: gray;
+  height: 5rem;
+  color: white;
+  font-size: 1rem;
+}
+aside {
+  grid-area: sidebar;
+}
+aside a {
+  display: block;
+  color: black;
+  padding: 1rem;
+  text-decoration: none;
+}
+aside ul {
+  list-style-type: none;
+  padding: 0;
+}
+aside a:hover,
+aside a#active {
+  background-color: gray;
+  color: white;
+}
+main {
+  grid-area: main;
+}
+footer {
+  grid-area: footer;
+  text-align: center;
+  background-color: black;
+  color: white;
+}
+.flexbox-nav {
+  background-color: gray;
+  padding: 1rem;
+}
+.flexbox-nav ul {
+  display: flex;
+  list-style-type: none;
+  margin: 0;
+  gap: 1rem;
+}
+.flexbox-nav a {
+  color: white;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  display: block;
+}
+.flexbox-nav a:hover,
+.flexbox-nav a#active {
+  background-color: lightgray;
+}
+
+/*media queries */
+
+@media (max-width: 768px) {
+  .container {
+    grid-template-areas:
+    "header"
+    "sidebar"
+    "main"
+    "footer";
+    grid-template-columns: 1fr;
+  }
+
+  .flexbox-nav ul {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .flexbox-nav ul li {
+    text-align: center;
+    border-bottom: lightgray 1px solid;
+  }
+
+  header {
+    width: 100%;
+    text-align: center;
+  }
+
+  img {
+    width: 100%;
+  }
+}
